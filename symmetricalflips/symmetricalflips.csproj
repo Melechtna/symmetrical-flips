@@ -1,0 +1,31 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net6.0</TargetFramework>
+    <ImplicitUsings>disable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <AssemblyName>SymmetricalFlips</AssemblyName>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Reference Include="MelonLoader">
+      <HintPath>/home/melechtna/.local/share/Steam/steamapps/common/Unfair Flips/MelonLoader/net6/MelonLoader.dll</HintPath>
+    </Reference>
+    <Reference Include="0Harmony">
+      <HintPath>/home/melechtna/.local/share/Steam/steamapps/common/Unfair Flips/MelonLoader/net6/0Harmony.dll</HintPath>
+    </Reference>
+    <Reference Include="Assembly-CSharp">
+      <HintPath>/home/melechtna/.local/share/Steam/steamapps/common/Unfair Flips/Unfair Flips_Data/Managed/Assembly-CSharp.dll</HintPath>
+    </Reference>
+    <Reference Include="UnityEngine.CoreModule">
+      <HintPath>/home/melechtna/.local/share/Steam/steamapps/common/Unfair Flips/Unfair Flips_Data/Managed/UnityEngine.CoreModule.dll</HintPath>
+    </Reference>
+    <Reference Include="UnityEngine.UI">
+      <HintPath>/home/melechtna/.local/share/Steam/steamapps/common/Unfair Flips/Unfair Flips_Data/Managed/UnityEngine.UI.dll</HintPath>
+    </Reference>
+    <Reference Include="Unity.TextMeshPro">
+      <HintPath>/home/melechtna/.local/share/Steam/steamapps/common/Unfair Flips/Unfair Flips_Data/Managed/Unity.TextMeshPro.dll</HintPath>
+    </Reference>
+  </ItemGroup>
+
+</Project>
